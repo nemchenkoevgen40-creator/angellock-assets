@@ -41,7 +41,7 @@ for p in d['products']:
         if len(imgs) > 1: it['additional_image_link'] = imgs[1:10]
         if ptype: it['product_type'] = ptype
         if sku: it['custom_label_0'] = sku[:100]
-        if len(eds) > 1: it['item_group_id'] = puid
+        if len(eds) > 1: it['item_group_id'] = 'grp-' + puid
         sz = opts.get('Розмір') or opts.get('Розміри'); col = opts.get('Колір') or chars.get('Колір')
         if sz: it['size'] = str(sz)[:200]
         if col: it['color'] = str(col)[:200]
